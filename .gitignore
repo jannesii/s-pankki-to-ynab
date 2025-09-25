@@ -1,0 +1,16 @@
+*.exe
+*.csv
+*.txt
+*.json
+*.lnk
+*.spec
+*.pyc
+*.env
+*.ps1
+Config/info.json
+
+dist/
+pybuild/
+.venv/
+run.log
+__pycache__/
